@@ -4,7 +4,7 @@
 ## URL
 * Методы API: `/api/{pluginAlias}/{methodAlias}`
 * Ресурсы виджетов `/widgets/{pluginAlias}/{filePath}`
-* Ресурсы web-apps /webapp/{pluginAlias}/{filePath}`
+* Ресурсы web-apps `/webapp/{pluginAlias}/{filePath}`
 
 МОДУЛИ
 	`{PluginAlias}.{ModuleAlias}`
